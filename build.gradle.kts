@@ -1,6 +1,6 @@
 plugins {
     java
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("io.spring.dependency-management") version "1.1.7"
 }
 
@@ -43,12 +43,12 @@ dependencies {
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 
     // mapstruct
-    val mapstructVersion = "1.6.3"
+    val mapstructVersion = "1.7.0"
     implementation("org.mapstruct:mapstruct:${mapstructVersion}")
     annotationProcessor("org.mapstruct:mapstruct-processor:${mapstructVersion}")
 
     // spring open api (3.x line targets Spring Boot 4 / Spring Framework 7)
-    implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1")
+    implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.3.1")
 }
 
 tasks.withType<Test> {
